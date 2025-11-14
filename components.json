@@ -1,0 +1,118 @@
+{
+  "version": "1.0.0",
+  "components": [
+    {
+      "name": "WeatherCard",
+      "description": "Displays weather information for a location",
+      "props": {
+        "temperature": {
+          "type": "number",
+          "required": true,
+          "description": "Temperature in Fahrenheit"
+        },
+        "condition": {
+          "type": "string",
+          "required": true,
+          "description": "Weather condition (e.g., Sunny, Rainy, Cloudy)"
+        },
+        "location": {
+          "type": "string",
+          "required": true,
+          "description": "Location name"
+        },
+        "humidity": {
+          "type": "number",
+          "required": false,
+          "description": "Humidity percentage"
+        }
+      }
+    },
+    {
+      "name": "InfoCard",
+      "description": "Displays an information card with title and content",
+      "props": {
+        "title": {
+          "type": "string",
+          "required": true,
+          "description": "Card title"
+        },
+        "content": {
+          "type": "string",
+          "required": true,
+          "description": "Card content text"
+        },
+        "type": {
+          "type": "string",
+          "required": false,
+          "description": "Card type: info, warning, success, error",
+          "default": "info"
+        }
+      }
+    },
+    {
+      "name": "ChartCard",
+      "description": "Displays a simple chart",
+      "props": {
+        "title": {
+          "type": "string",
+          "required": true,
+          "description": "Chart title"
+        },
+        "data": {
+          "type": "array",
+          "required": true,
+          "description": "Array of data points with label and value"
+        },
+        "chartType": {
+          "type": "string",
+          "required": false,
+          "description": "Type of chart: bar, line, pie",
+          "default": "bar"
+        }
+      }
+    },
+    {
+      "name": "ButtonGroup",
+      "description": "Displays a group of action buttons",
+      "props": {
+        "buttons": {
+          "type": "array",
+          "required": true,
+          "description": "Array of button objects with label and action"
+        }
+      }
+    },
+    {
+      "name": "StockChart",
+      "description": "Displays stock price information with trend chart",
+      "props": {
+        "ticker": {
+          "type": "string",
+          "required": true,
+          "description": "Stock ticker symbol (e.g., TSLA, AAPL)"
+        },
+        "timeRange": {
+          "type": "string",
+          "required": false,
+          "description": "Time range for chart: 1D, 1W, 1M, 3M, 1Y, 5Y",
+          "default": "1Y"
+        },
+        "currentPrice": {
+          "type": "number",
+          "required": true,
+          "description": "Current stock price"
+        },
+        "change": {
+          "type": "number",
+          "required": true,
+          "description": "Price change amount"
+        },
+        "changePercent": {
+          "type": "number",
+          "required": true,
+          "description": "Price change percentage"
+        }
+      }
+    }
+  ]
+}
